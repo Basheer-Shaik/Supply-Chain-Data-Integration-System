@@ -1,0 +1,10 @@
+.venv/
+
+.idea/
+
+_pycache_/
+
+# Large data files
+fact_table/
+final_data/
+*.csv
